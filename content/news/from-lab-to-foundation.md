@@ -5,7 +5,7 @@ date: 2026-11-28
 authors:
   - name: "Ana Jimenez Santamaria"
     orcid: "0009-0001-7465-9727"
-    affiliations: PyTorch Foundation
+    affiliations: ["PyTorch Foundation"]
 Description: "How vLLM’s growth and the PyTorch Foundation are advancing academic open source."
 ---
 
@@ -23,11 +23,11 @@ Many research projects with the same potential do not get the chance to take tha
 
 The cause is not a lack of talent. Academic funding rewards new results, not maintenance. Faculty divide their time between research, teaching and advising. Academic OSPOs [operate with very small teams](https://curioss.org/news/small-teams-big-impact/), and mentors from outside the university are hard to find and hard to keep. Students want experience on real projects that a future employer can see, but [structured opportunities are fewer than the students who need them](https://curioss.org/news/closing-the-skills-gap--how-academic-ospos-are-leading-the-way-with-open-source-internships/).
 
-What vLLM had is not better research. It is everything around the research: a license that others can build on, clear governance, documentation, a way for new contributors to join, and a neutral home when the project becomes larger than the lab. 
+What vLLM had is not better research. It is everything around the research: a license that others can build on, clear governance, documentation, a way for new contributors to join, and a neutral home when the project becomes larger than the lab.
 
 ## A Working Group With One Mission: Find and Help the Next vLLM
 
-PyTorch is one of the most common frameworks in AI research, and any institution with machine learning labs almost certainly has teams that use it. 
+PyTorch is one of the most common frameworks in AI research, and any institution with machine learning labs almost certainly has teams that use it.
 
 The PyTorch Foundation, part of the Linux Foundation, is the home for PyTorch and for related projects in its ecosystem such as vLLM or Ray. PyTorch Foundation also has an OSPO and Academic Outreach Working Group which I happen to be part of as one of their co-chairs. The WG has an approved 2027 budget and aims now to achieve this simple but ambitious goal: help bring the next vLLM to the PyTorch Foundation. This means helping a research team get the support needed to keep its software alive, and ensuring that projects that are ready for a wider community have a clear path forward.
 
@@ -45,7 +45,7 @@ The 2027 plan has four aims:
 - Support university groups: Connect student and research projects with mentors, resources and peers during the whole year.
 - Help projects become sustainable: Give guidance on licensing, governance, documentation, contributor onboarding and maintainer succession, with a reusable repository template. One target is that at least one project is accepted for incubation in the Foundation.
 - Make participation accessible: Run a free academic workshop linked to PyTorchCon, bring the program to one scientific conference such as NeurIPS, and fund travel to PyTorch Conference North America to students who could not attend without it.
-- Improve outreach and learning: Promote the activities together with the conference CFP, coordinate dates with academic calendars, give an award for the best academic project, and run an academic survey to set the 2028 priorities
+- Improve outreach and learning: Promote the activities together with the conference CFP, coordinate dates with academic calendars, give an award for the best academic project, and run an academic survey to set the 2028 priorities.
 
 ## Get Involved
 
@@ -57,4 +57,4 @@ The [working group](https://pytorch.org/working-groups/) meets on the third Wedn
 
 Thanks to the chairs and members of the PyTorch Foundation OSPO and Academic Outreach Working Group for their work and support: Andrea Mattia Garavagno (ETH Zurich), George Chellapa (NVIDIA), Shoji Kajita (Nagoya University), Souvik Hazra, Stephanie Lieggi (UC Santa Cruz), Steven Pousty (Red Hat), Sumantro Mukherjee (Red Hat), Vessela Ensberg (University of California, Davis), Vijay Janapa Reddi (Harvard University), Zach Chandler (Stanford University), and more!
 
-**AI tools** were used in preparing this blog post to quickly find references on how the featured projects’ contributor communities grew and to gather links to the working group’s contribution channels. They were also used for light proofreading, reordering sections, and clarifying section headings
+**AI tools** were used in preparing this blog post to quickly find references on how the featured projects’ contributor communities grew and to gather links to the working group’s contribution channels. They were also used for light proofreading, reordering sections, and clarifying section headings.
