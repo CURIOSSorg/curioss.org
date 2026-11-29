@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <title>From Lab to Foundation: Helping Academic OSPOs Sustain AI Research Projects</title>
+
+  <!-- mobile responsive meta -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+  <meta name="description"
+    content="How vLLM’s growth and the PyTorch Foundation are advancing academic open source.">
+  
+  <meta name="author" content="CURIOSS">
+  <meta name="generator" content="Hugo 0.170.1">
+
+  <!-- plugins -->
+  
+  <link rel="stylesheet" href="https://curioss.org/plugins/bootstrap/bootstrap.min.css">
+  
+  <link rel="stylesheet" href="https://curioss.org/plugins/themify-icons/themify-icons.css">
+  
+  <link rel="stylesheet" href="https://curioss.org/plugins/slick/slick.css">
+  
+  <link rel="stylesheet" href="https://curioss.org/plugins/youmax/youmax.css">
+  
+  <link rel="stylesheet" href="https://curioss.org/plugins/bootstrap-select/css/bootstrap-select.min.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  
+  
+
+  <!-- Main Stylesheet -->
+  
+  <link href="https://curioss.org/scss/style.min.css" rel="stylesheet" media="screen" />
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicons/color_logo_vert1.svg">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="layout" content="page -  - news - news - /home/runner/work/curioss.org/curioss.org/content/news/_index.md">
+
+  
+
+  
+
+  
+  <link rel="alternate" type="application/rss+xml" title="CURIOSS — News" href="https://curioss.org/news/index.xml">
+  <link rel="alternate" type="application/atom+xml" title="CURIOSS — News (full text)" href="https://curioss.org/news/atom.xml">
+  
+
+  <meta property="og:url" content="https://curioss.org/news/from-lab-to-foundation/">
+	<meta property="og:site_name" content="CURIOSS">
+	<meta property="og:title" content="From Lab to Foundation: Helping Academic OSPOs Sustain AI Research Projects">
+	<meta property="og:description" content="How vLLM’s growth and the PyTorch Foundation are advancing academic open source.">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="news">
+		<meta property="article:published_time" content="2026-11-28T00:00:00+00:00">
+		<meta property="article:modified_time" content="2026-11-28T00:00:00+00:00">
+
+  
+  
+  <meta property="og:image" content="https://curioss.org/images/news/from-lab-to-foundation.png" />
+  
+  
+
+</head><body><!-- navigation -->
+<header class="navigation">
+  <div class="container">
+    
+    <nav class="navbar navbar-expand-lg navbar-light bg-transparent">
+      <a class="navbar-brand" href="https://curioss.org/">
+        <img width="200px" class="img-fluid" src="https://curioss.org/images/color_horizontal_logotype1.svg"
+          alt="CURIOSS">
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-toggle="collapse" data-target="#navigation">
+        <i class="ti-menu"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navigation">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="https://curioss.org/"> Home </a>
+          </li>
+          
+          
+          <li class="nav-item">
+            <a class="nav-link" href="https://curioss.org/news" >News</a>
+          </li>
+          
+          
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-toggle="dropdown" aria-haspopup="true"
+              aria-expanded="false"> Resources</a>
+            <div class="dropdown-menu">
+              
+              <a class="dropdown-item" href="https://curioss.org/patterns/">CURIOSS Patterns</a>
+              
+              <a class="dropdown-item" href="https://curioss.org/resources/curioss-talks">CURIOSS Talks</a>
+              
+              <a class="dropdown-item" href="https://curioss.org/resources/curioss-github-repos">CURIOSS GitHub Repos</a>
+              
+              <a class="dropdown-item" href="https://curioss.org/resources/funding-opportunities">Funding Opportunities</a>
+              
+              <a class="dropdown-item" href="https://zenodo.org/records/13910683">Definition of an Academic OSPO</a>
+              
+              <a class="dropdown-item" href="https://curioss.org/resources/resources-list">Resources List</a>
+              
+              <a class="dropdown-item" href="https://curioss.org/academic-map/intro.html">CURIOSS Academic Map</a>
+              
+            </div>
+          </li>
+          
+          
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-toggle="dropdown" aria-haspopup="true"
+              aria-expanded="false"> About</a>
+            <div class="dropdown-menu">
+              
+              <a class="dropdown-item" href="https://curioss.org/about">About CURIOSS</a>
+              
+              <a class="dropdown-item" href="https://curioss.org/about/join">Join CURIOSS</a>
+              
+              <a class="dropdown-item" href="https://curioss.org/about/members">Members</a>
+              
+              <a class="dropdown-item" href="https://curioss.org/about/codeofconduct">Code of Conduct</a>
+              
+              <a class="dropdown-item" href="https://curioss.org/about/contact">Contact</a>
+              
+            </div>
+          </li>
+          
+          
+        </ul>
+        
+      </div>
+    </nav>
+  </div>
+</header>
+<!-- /navigation -->
+
+
+</section>
+<section class="notice btn-primary text-light">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-12 text-center">
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="section section-first">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-10 mx-auto">
+        <img src="https://curioss.org/images/news/from-lab-to-foundation.png" alt="From Lab to Foundation: Helping Academic OSPOs Sustain AI Research Projects" class="img-fluid w-100 rounded mb-4">
+        <h1 class="h2 mb-4">From Lab to Foundation: Helping Academic OSPOs Sustain AI Research Projects</h1>
+        
+<ul class="post-authors list-unstyled" aria-label="Authors">
+  <li>
+    <span class="post-author-name">Ana Jimenez Santamaria</span>
+    <a class="post-author-orcid" href="https://orcid.org/0009-0001-7465-9727" title="ORCID iD: 0009-0001-7465-9727" aria-label="ORCID iD of Ana Jimenez Santamaria"><i class="fab fa-orcid" aria-hidden="true"></i></a>
+    <span class="post-author-affiliation">(PyTorch Foundation)</span>
+  </li>
+</ul>
+        <p class="post-date">Nov 28, 2026</p>
+        <ul>
+          
+        </ul>
+        <div class="content post-content"><p>PyTorch Foundation’s OSPO and Academic Outreach Working Group invites academic OSPOs to shape the 2027 plan by identifying promising campus and lab projects, connecting the group with their students and researchers, and sharing what support they need.</p>
+<p>In 2023, researchers at the Sky Computing Lab at UC Berkeley released a piece of software called <a href="https://vllm.ai/">vLLM</a>. Three years later, vLLM is the open source engine that powers most open-weight models, and it runs in production at companies around the world. In 2025 it became a hosted project of the PyTorch Foundation.</p>
+<p>The project no longer depends on one grant or one group of students. As a university project, vLLM grew <a href="https://vllm.ai/blog/2025-01-10-vllm-2024-wrapped-2025-vision">from 190 to 740 contributors during 2024</a>. When it joined the PyTorch Foundation in 2025, it had <a href="https://pytorch.org/blog/pytorch-foundation-welcomes-vllm/">more than 1,000 contributors</a> and <a href="https://www.redhat.com/en/topics/ai/what-is-vllm">more than 2,200 unique contributors</a> just one year later. GitHub&rsquo;s Octoverse report listed vLLM <a href="https://github.blog/news-insights/octoverse/what-the-fastest-growing-tools-reveal-about-how-software-is-being-built/">among the ten fastest-growing open source projects by contributors</a>.</p>
+<p>The story of vLLM is a success for academic open source. It is also a path that the PyTorch Foundation is now building for more research projects through one of its working groups. This post describes that work and how academic OSPOs can take part in it.</p>
+<h2 id="what-usually-happens-to-research-software">What Usually Happens To Research Software</h2>
+<p>Many research projects with the same potential do not get the chance to take that path. A lab publishes its code with a paper. Other people start to use it. Then the grant ends, or the PhD student who wrote the code graduates, and nobody is left to answer issues. The research was good, and the project still stops.</p>
+<p>The cause is not a lack of talent. Academic funding rewards new results, not maintenance. Faculty divide their time between research, teaching and advising. Academic OSPOs <a href="https://curioss.org/news/small-teams-big-impact/">operate with very small teams</a>, and mentors from outside the university are hard to find and hard to keep. Students want experience on real projects that a future employer can see, but <a href="https://curioss.org/news/closing-the-skills-gap--how-academic-ospos-are-leading-the-way-with-open-source-internships/">structured opportunities are fewer than the students who need them</a>.</p>
+<p>What vLLM had is not better research. It is everything around the research: a license that others can build on, clear governance, documentation, a way for new contributors to join, and a neutral home when the project becomes larger than the lab.</p>
+<h2 id="a-working-group-with-one-mission-find-and-help-the-next-vllm">A Working Group With One Mission: Find and Help the Next vLLM</h2>
+<p>PyTorch is one of the most common frameworks in AI research, and any institution with machine learning labs almost certainly has teams that use it.</p>
+<p>The PyTorch Foundation, part of the Linux Foundation, is the home for PyTorch and for related projects in its ecosystem such as vLLM or Ray. PyTorch Foundation also has an OSPO and Academic Outreach Working Group which I happen to be part of as one of their co-chairs. The WG has an approved 2027 budget and aims now to achieve this simple but ambitious goal: help bring the next vLLM to the PyTorch Foundation. This means helping a research team get the support needed to keep its software alive, and ensuring that projects that are ready for a wider community have a clear path forward.</p>
+<h2 id="what-the-group-accomplished-in-2026">What the Group Accomplished in 2026</h2>
+<p>The plan for 2027 builds on two results from this year:</p>
+<ul>
+<li>We hosted <a href="https://events.linuxfoundation.org/pytorch-conference-north-america/features-add-ons/co-located-events/#from-academia-to-adoption-workshop">From Academia to Adoption</a> on Day 0 of PyTorch Conference North America. The group <a href="https://pytorch.org/blog/from-research-project-to-open-source-ecosystem-bring-your-academic-pytorch-project-to-pytorchcon-na/">invited academic projects from all domains to apply</a>. Selected projects presented lightning talks, and then worked with mentors in office hours on open source readiness, governance, reproducibility, community and security.</li>
+<li>We helped <a href="https://pytorch.org/blog/tinytorch-dont-just-import-pytorch-build-it/">TinyTorch</a> gain visibility in the PyTorch community. It is a free, open source curriculum from Harvard University and ETH Zurich. Students use the curriculum to build a working machine learning framework from scratch, in 20 modules, on a laptop with no GPU.</li>
+</ul>
+<h2 id="opportunities-for-the-ai-research-projects-on-your-campus-in-2027">Opportunities for the AI Research Projects on your Campus in 2027</h2>
+<p>The 2027 plan has four aims:</p>
+<ul>
+<li>Support university groups: Connect student and research projects with mentors, resources and peers during the whole year.</li>
+<li>Help projects become sustainable: Give guidance on licensing, governance, documentation, contributor onboarding and maintainer succession, with a reusable repository template. One target is that at least one project is accepted for incubation in the Foundation.</li>
+<li>Make participation accessible: Run a free academic workshop linked to PyTorchCon, bring the program to one scientific conference such as NeurIPS, and fund travel to PyTorch Conference North America to students who could not attend without it.</li>
+<li>Improve outreach and learning: Promote the activities together with the conference CFP, coordinate dates with academic calendars, give an award for the best academic project, and run an academic survey to set the 2028 priorities.</li>
+</ul>
+<h2 id="get-involved">Get Involved</h2>
+<p>If you are part of an academic OSPO, we need you. We want this program to grow from the needs of your campus, so tell us: Which project on your campus could be the next vLLM? What would it need to get there? What is missing from the plan for your institution? The updated charter is open for comments in a <a href="https://github.com/pytorch-fdn/wg-ospo-and-academic-outreach/pull/23">pull request</a>, with a summary in <a href="https://github.com/pytorch-fdn/wg-ospo-and-academic-outreach/issues/24">this issue</a>.</p>
+<p>The <a href="https://pytorch.org/working-groups/">working group</a> meets on the third Wednesday of each month and uses the <code>#ospo-and-academic-outreach</code> channel in the PyTorch Foundation <a href="https://pytorch.slack.com/archives/C0A8QAH4KGA">Slack</a> and <a href="https://lists.pytorch.org/g/ospo-outreach">mailing list</a> for news and updates. The charter, meeting notes and materials are in the <a href="https://github.com/pytorch-fdn/wg-ospo-and-academic-outreach">repository</a>.</p>
+<h2 id="acknowledgements">Acknowledgements</h2>
+<p>Thanks to the chairs and members of the PyTorch Foundation OSPO and Academic Outreach Working Group for their work and support: Andrea Mattia Garavagno (ETH Zurich), George Chellapa (NVIDIA), Shoji Kajita (Nagoya University), Souvik Hazra, Stephanie Lieggi (UC Santa Cruz), Steven Pousty (Red Hat), Sumantro Mukherjee (Red Hat), Vessela Ensberg (University of California, Davis), Vijay Janapa Reddi (Harvard University), Zach Chandler (Stanford University), and more!</p>
+<p><strong>AI tools</strong> were used in preparing this blog post to quickly find references on how the featured projects’ contributor communities grew and to gather links to the working group’s contribution channels. They were also used for light proofreading, reordering sections, and clarifying section headings.</p>
+</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+<footer class="bg-light section pb-0">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 col-sm-6 mb-5">
+        
+        <ul class="list-unstyled footer-list">
+          
+          <li><b class="mt-2 d-block"><a href="https://curioss.org/" target="_blank">Home</a></b></li>
+          
+        </ul>
+        
+      </div>
+      <div class="col-md-3 col-sm-6 mb-5">
+        
+        <ul class="list-unstyled footer-list">
+          
+          <li><b class="mt-2 d-block"><a href="https://curioss.org/news" target="_blank">News</a></b></li>
+          
+          <li><b class="mt-2 d-block"><a href="https://curioss.org/resources/" target="_blank">Resources</a></b></li>
+          
+          <li><a href="https://curioss.org/patterns/" target="_blank">CURIOSS Patterns</a></li>
+          
+          <li><a href="https://curioss.org/resources/curioss-talks" target="_blank">CURIOSS Talks</a></li>
+          
+          <li><a href="https://curioss.org/resources/curioss-github-repos" target="_blank">CURIOSS GitHub Repos</a></li>
+          
+          <li><a href="https://zenodo.org/records/13910683" target="_blank">Definition of an Academic OSPO</a></li>
+          
+          <li><a href="https://curioss.org/resources/resources-list" target="_blank">Resources List</a></li>
+          
+          <li><a href="https://curioss.org/academic-map/intro.html" target="_blank">CURIOSS Academic Map</a></li>
+          
+        </ul>
+        
+      </div>
+      <div class="col-md-3 col-sm-6 mb-5">
+        
+        <ul class="list-unstyled footer-list">
+          
+          <li><b class="mt-2 d-block"><a href="https://curioss.org/about" target="_blank">About</a></b></li>
+          
+          <li><a href="https://curioss.org/about" target="_blank">About CURIOSS</a></li>
+          
+          <li><a href="https://curioss.org/about/join" target="_blank">Join CURIOSS</a></li>
+          
+          <li><a href="https://curioss.org/about/members" target="_blank">Members</a></li>
+          
+          <li><a href="https://curioss.org/about/codeofconduct" target="_blank">Code of Conduct</a></li>
+          
+          <li><a href="https://curioss.org/about/contact" target="_blank">Contact</a></li>
+          
+        </ul>
+        
+      </div>
+      <div class="col-md-3 col-sm-6 mb-5">
+        <a class="d-block mb-3" href="https://curioss.org/"><img width="200px"  class="img-fluid" src="https://curioss.org/images/color_horizontal_logotype1.svg" alt="CURIOSS"></a>
+        
+        
+        <ul class="list-inline social-icons">
+          
+          <li class="list-inline-item">
+            <a href="https://github.com/CURIOSSorg">
+              
+                <i class="ti-github"></i>
+              
+            </a>
+          </li>
+          
+          <li class="list-inline-item">
+            <a href="https://www.linkedin.com/company/curioss/">
+              
+                <i class="ti-linkedin"></i>
+              
+            </a>
+          </li>
+          
+          <li class="list-inline-item">
+            <a href="https://bsky.app/profile/curiossorg.bsky.social">
+              
+                <i class="fab fa-bluesky"></i>
+              
+            </a>
+          </li>
+          
+          <li class="list-inline-item">
+            <a href="https://fosstodon.org/@curioss">
+              
+                <i class="fab fa-mastodon"></i>
+              
+            </a>
+          </li>
+          
+          <li class="list-inline-item">
+            <a href="mailto:info@curioss.org">
+              
+                <i class="ti-email"></i>
+              
+            </a>
+          </li>
+          
+        </ul>
+        
+      </div>
+    </div>
+    <div class="text-center py-4 mt-4">
+      <p class="content mb-2 text-muted small">
+        <img width="100px"  src="https://curioss.org/images/cc-by-4.0.png" alt="Creative Commons License" class="img-fluid">
+      </p>
+      <p class="content mb-2 text-muted small">Content on this site, made by CURIOSS, is licensed under a  <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.</p>
+    </div> 
+    <div class="border-top border-default text-center py-4 mt-4">
+      <small class="content">Design by <a href="https://themefisher.com/">Themefisher</a> and <a href="https://gethugothemes.com/">Gethugothemes</a>, icons by <a href="https://storyset.com/people">Freepik Storyset</a></small>
+    </div>
+    
+  </div>
+</footer>
+
+<!-- JS Plugins -->
+
+<script src="https://curioss.org/plugins/jQuery/jquery.min.js"></script>
+
+<script src="https://curioss.org/plugins/bootstrap/bootstrap.min.js"></script>
+
+<script src="https://curioss.org/plugins/slick/slick.min.js"></script>
+
+<script src="https://curioss.org/plugins/youmax/youmax.js"></script>
+
+<script src="https://curioss.org/plugins/bootstrap-select/js/bootstrap-select.min.js"></script>
+
+
+<!-- Main Script -->
+
+<script src="https://curioss.org/js/script.min.js"></script>
+
+<script>
+	$('#youmax').youmax({
+	apiKey:'AIzaSyCTmhVwOZhhT1WceQm9MobWFuJIA6lI-Dw',
+	youTubeChannelURL: "https://www.youtube.com/channel/UCoSPSd6Or4F_vpjo4SmyoEA",
+	youmaxDefaultTab: "UPLOADS",
+	youmaxColumns: 3,
+	showVideoInLightbox: false,
+	maxResults: 6,
+});
+$(function(){
+  $('#langpicker').selectpicker();
+  $('#langpicker').change(function() {
+    window.location.href = this.value;
+  });
+});
+</script>
+
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4PEP8NJXFE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-4PEP8NJXFE');
+</script>
+  </body>
+
+</html>
