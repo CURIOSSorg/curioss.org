@@ -4,6 +4,12 @@
 # Each detail here comes from the newest post that states it.
 
 authors:
+- name: Ana Jimenez Santamaria
+  orcid: 0009-0001-7465-9727
+  affiliations:
+  - PyTorch Foundation
+  posts:
+  - content/news/from-lab-to-foundation.md
 - name: Ciara Flanagan
   orcid: 0009-0005-3153-7673
   affiliations:
