@@ -1,5 +1,40 @@
 talks:
 
+  - slug: virginia-scarlett
+    name: "Virginia Scarlett"
+    date: 2026-12-01T03:00:00
+    title: "The State of Academic OSPOs 2026"
+    image: /images/resources/virginia_scarlett.png
+    youtubeLink: https://www.youtube.com/watch?v=F2liaQV5mXI
+    
+  - slug: jeff-young
+    name: "Jeff Young"
+    date: 2026-12-01T02:30:00
+    title: "Simplifying Institutional Repo Auditing with RepoAuditorWeb"
+    image: /images/resources/jeff_young.png
+    youtubeLink: hhttps://www.youtube.com/watch?v=2Gek5wIo7nk
+    
+  - slug: megan-forbes
+    name: "Megan Forbes"
+    date: 026-12-01T02:00:00
+    title: "Building a Research Software Support Network"
+    image: /images/resources/megan_forbes.png
+    youtubeLink: https://www.youtube.com/watch?v=OkbfxfNQ16w
+
+  - slug: austin-check
+    name: "Austin Check"
+    date: 2026-12-01T01:30:00
+    title: "Introduction to I-Corps"
+    image: /images/resources/austin_check.png
+    youtubeLink: https://www.youtube.com/watch?v=3nkl-lx8pqY
+    
+  - slug: kendall-fortney
+    name: "Kendall Fortney"
+    date: 2026-12-01T01:00:00
+    title: "Digital AI Infrastructure and Open University Ecosystems"
+    image: /images/resources/kendall_fortney.png
+    youtubeLink: https://www.youtube.com/watch?v=PfiyBr6BZaQ
+
   - slug: david-lippert
     name: "David Lippert"
     date: 2026-11-19
