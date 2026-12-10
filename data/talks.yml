@@ -12,7 +12,7 @@ talks:
     date: 2026-12-01T02:30:00
     title: "Simplifying Institutional Repo Auditing with RepoAuditorWeb"
     image: /images/resources/jeff_young.png
-    youtubeLink: hhttps://www.youtube.com/watch?v=2Gek5wIo7nk
+    youtubeLink: https://www.youtube.com/watch?v=2Gek5wIo7nk
     
   - slug: megan-forbes
     name: "Megan Forbes"
