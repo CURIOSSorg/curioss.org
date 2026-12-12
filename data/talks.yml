@@ -39,7 +39,7 @@ talks:
     name: "Collin Capano"
     date: 2026-12-01T07:05:00
     title: "Lessons Learned From My Semester of Teaching an OSS Course"
-    image: static/images/resources/collin_capano.png
+    image: /images/resources/collin_capano.png
     youtubeLink: https://www.youtube.com/watch?v=eAyVPHSYH1s&list=PLCdnq3-lDFlk&index=5
     
   - slug: austin-check
